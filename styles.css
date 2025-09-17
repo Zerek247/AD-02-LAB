@@ -1,0 +1,20 @@
+
+h1 {
+  color: green;
+}
+
+.blue {
+  color: blue;
+}
+
+#red {
+  color: red;
+}
+
+#img{
+    height: 10em;
+}
+
+#img:hover{
+    height: 12em;
+}
